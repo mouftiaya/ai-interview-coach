@@ -13,9 +13,7 @@ fourni (`/generate`, port 8001) et Ollama (llama3.2).
 
 | Mode sombre | Mode clair |
 |---|---|
-| [Mode sombre]<img width="1274" height="622" alt="Capture d’écran (7563)" src="https://github.com/user-attachments/assets/ba64b080-9b58-451b-991a-d9c339519325" />
- | [Mode clair]
- |<img width="1313" height="621" alt="Capture d’écran (7562)" src="https://github.com/user-attachments/assets/64ae86f5-fa38-48b5-8b01-39db96278a21" />
+| <img alt="Mode sombre" src="https://github.com/user-attachments/assets/ba64b080-9b58-451b-991a-d9c339519325" /> | <img alt="Mode clair" src="https://github.com/user-attachments/assets/64ae86f5-fa38-48b5-8b01-39db96278a21" /> |
 
 ### Déroulement d'un entretien
 
@@ -24,9 +22,7 @@ Génération d'une question, réponse du candidat, puis évaluation par l'IA
 
 | Partie 1 : question et réponse | Partie 2 : évaluation |
 |---|---|
-| [Partie 1]<img width="1285" height="615" alt="Capture d’écran (7561)" src="https://github.com/user-attachments/assets/acdcf58e-a077-424a-b4cd-66fc04a8a74b" />
- | [Partie 2]<img width="1313" height="621" alt="Capture d’écran (7562)" src="https://github.com/user-attachments/assets/4e4491dc-469e-4cc2-b3b0-ef4725a91689" />
- |
+| <img alt="Partie 1" src="https://github.com/user-attachments/assets/acdcf58e-a077-424a-b4cd-66fc04a8a74b" /> | <img alt="Partie 2" src="https://github.com/user-attachments/assets/4e4491dc-469e-4cc2-b3b0-ef4725a91689" /> |
 
 ## Améliorations apportées
 
@@ -66,4 +62,4 @@ Génération d'une question, réponse du candidat, puis évaluation par l'IA
 ## Limites
 
 - Le score est produit par un modèle de langage local : il donne une tendance, ce n'est pas une note exacte.
-- L'historique n'est pas sauvegardé entre deux sessions.<img width="1274" height="622" alt="Capture d’écran (7563)" src="https://github.com/user-attachments/assets/f783bee6-8481-4a65-9192-725197edb507" />
+- L'historique n'est pas sauvegardé entre deux sessions.
