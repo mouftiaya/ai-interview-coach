@@ -7,6 +7,11 @@ candidat (score, points forts, points à améliorer, réponse suggérée, recomm
 Travail réalisé dans `challenge_page.dart` (frontend), avec le backend FastAPI
 fourni (`/generate`, port 8001) et Ollama (llama3.2).
 
+## Équipe
+
+Projet réalisé en binôme par :
+- **Aya Moufti**
+- **Nada Cherifi**
 ## Aperçu
 
 ### Mode sombre et mode clair
